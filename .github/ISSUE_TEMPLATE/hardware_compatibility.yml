@@ -1,0 +1,58 @@
+name: Hardware Compatibility Report
+description: Share test results for your doorbell, camera, intercom, or door relay.
+title: "[Hardware]: "
+labels: ["hardware", "compatibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Help improve the **vido Hardware Compatibility Matrix**! Please never post real IPs, credentials, or tokens.
+  - type: input
+    id: model
+    attributes:
+      label: Brand & Model (plus Firmware Version)
+      placeholder: "e.g. Reolink Video Doorbell PoE (v3.0.x)"
+    validations:
+      required: true
+  - type: dropdown
+    id: integration
+    attributes:
+      label: Integration / Protocol Tested
+      options:
+        - RTSP / go2rtc
+        - Frigate NVR + MQTT
+        - ONVIF Profile S / PullPoint
+        - ONVIF Relay
+        - Shelly (Gen1 / Gen2+)
+        - Home Assistant / ESPHome / Custom HTTP
+        - Dahua CGI (Beta)
+        - Hikvision ISAPI (Beta)
+        - SIP / VoIP Intercom (Beta)
+        - WebSocket PCM 16 kHz Talkback (Beta)
+    validations:
+      required: true
+  - type: dropdown
+    id: overall
+    attributes:
+      label: Overall Result
+      options:
+        - Works completely
+        - Works partially (see notes)
+        - Does not work
+    validations:
+      required: true
+  - type: checkboxes
+    id: features
+    attributes:
+      label: Working Features
+      options:
+        - label: Live video (RTSP / go2rtc)
+        - label: Incoming ring detection
+        - label: Two-way audio
+        - label: Two-step door unlock
+        - label: Hardware audio loopback test
+  - type: textarea
+    id: notes
+    attributes:
+      label: Configuration Notes & Gotchas
+      placeholder: "e.g. ONVIF had to be enabled manually in the vendor app; substream works best."

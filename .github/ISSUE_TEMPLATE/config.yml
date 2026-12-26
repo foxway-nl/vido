@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation & Setup Recipes
+    url: https://foxway-nl.github.io/vido/
+    about: Read the quick start guide, Frigate/MQTT, WireGuard/ntfy, ONVIF, and SIP recipes.
+  - name: Hardware Compatibility Matrix
+    url: https://foxway-nl.github.io/vido/hardware-compatibility/
+    about: Check which doorbells, cameras, and relays are verified by the community.
+  - name: Security Vulnerability (Private)
+    url: https://github.com/foxway-nl/vido/blob/main/SECURITY.md
+    about: Please report security issues privately via info@foxway.nl.

@@ -1,0 +1,71 @@
+site_name: vido Documentation
+site_description: Official user guide for vido — a local-first Android smart doorbell & intercom app supporting RTSP/go2rtc, Frigate NVR, MQTT, ntfy, WireGuard, Tailscale, ONVIF, Shelly, Home Assistant, and SIP.
+site_author: FOXWAY Software
+site_url: https://foxway-nl.github.io/vido/
+repo_url: https://github.com/foxway-nl/vido
+repo_name: foxway-nl/vido
+edit_uri: ""
+
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to dark mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Home: index.md
+  - Core Concepts: concepts.md
+  - 10-Minute Quick Start: quickstart.md
+  - Recipes:
+      - Frigate + go2rtc + MQTT: recipes/frigate-go2rtc-mqtt.md
+      - 4G Remote Access (VPN & ntfy): recipes/remote-access-4g-vpn.md
+      - 2-Step Door Unlock (Smart Home): recipes/door-unlock-smart-home.md
+      - ONVIF, Reolink, Dahua & Hikvision: recipes/onvif-reolink-dahua-hikvision.md
+      - SIP / VoIP Intercoms (Beta): recipes/sip-intercom.md
+      - Two-Way Audio & Hardware Test: recipes/two-way-audio-and-hardware-test.md
+  - Backup, Privacy & Security: backup-privacy-security.md
+  - Troubleshooting & FAQ: troubleshooting.md
+  - Hardware Compatibility: hardware-compatibility.md
+  - Privacy Policy: privacy.md
+
+copyright: Copyright &copy; 2026 FOXWAY Software — info@foxway.nl

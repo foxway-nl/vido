@@ -1,0 +1,16 @@
+# MkDocs build output
+site/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+
+# Binaries & secrets (betas are distributed via GitHub Releases)
+*.apk
+*.aab
+*.jks
+*.keystore
+.env
+*.env

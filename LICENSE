@@ -1,0 +1,58 @@
+VIDO BETA EVALUATION LICENSE AGREEMENT
+Copyright (c) 2026 FOXWAY Software. All Rights Reserved.
+
+1. Ownership & Scope
+"vido" (including all Android application packages (APKs), updates, branding,
+artwork, and accompanying documentation distributed via
+https://github.com/foxway-nl/vido) is proprietary, closed-source software owned
+by FOXWAY Software ("Licensor"). No source code license is granted under this
+agreement.
+
+2. Limited Evaluation Grant (Testing Only)
+Subject to your compliance with this agreement, Licensor grants you a limited,
+non-exclusive, non-transferable, non-sublicensable, revocable license to
+download and install beta builds of vido solely for personal, non-commercial
+testing, evaluation, and providing feedback to Licensor.
+
+3. Restrictions
+Except to the extent expressly permitted by mandatory applicable law (such as
+statutory interoperability rights under EU law), you may not:
+  a. Redistribute, mirror, re-upload, sell, rent, lease, or otherwise make the
+     vido APK or beta packages available to third parties or third-party app
+     stores or APK repositories;
+  b. Use beta builds of vido for commercial purposes or bundle them with
+     commercial hardware or services without prior written consent from
+     Licensor;
+  c. Modify, translate, adapt, reverse engineer, decompile, or disassemble the
+     application;
+  d. Remove or alter any copyright, trademark, or proprietary notices.
+
+4. Beta Status, Expiration & Future Commercial Release
+vido is currently in pre-release beta. Beta builds may contain bugs, may stop
+functioning or expire after the beta testing period, and are not guaranteed to
+receive continued free updates. Licensor intends to publish the stable release
+of vido as a commercial product on the Google Play Store under separate
+commercial terms.
+
+5. Feedback
+If you submit bug reports, hardware compatibility reports, or feature
+suggestions (including via GitHub Issues), you grant Licensor a non-exclusive,
+royalty-free, perpetual right to use that feedback to improve vido without
+obligation or compensation.
+
+6. No Warranty & Limitation of Liability
+THE BETA SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.
+DO NOT RELY ON BETA SOFTWARE AS YOUR SOLE SECURITY OR LIFE-SAFETY SYSTEM.
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, LICENSOR SHALL NOT BE LIABLE
+FOR ANY INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES ARISING OUT OF
+OR IN CONNECTION WITH THE USE OF THIS BETA SOFTWARE.
+
+7. Termination & Governing Law
+Licensor may terminate or revoke this evaluation license at any time. Upon
+termination, you must cease using and uninstall all beta builds of vido. This
+agreement is governed by the laws of the Netherlands, without prejudice to
+mandatory consumer protection rules in your country of residence.
+
+Contact: FOXWAY Software — info@foxway.nl — https://foxway.nl

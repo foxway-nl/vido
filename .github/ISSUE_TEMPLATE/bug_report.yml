@@ -1,0 +1,54 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in a vido beta build.
+title: "[Bug]: "
+labels: ["bug", "beta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing **vido**! Please **remove private IPs, passwords, tokens, and RTSP URLs** before submitting.
+        Reports copied from **Settings & Management → System & Diagnostics → Diagnostic Log** are automatically sanitized.
+  - type: input
+    id: app_version
+    attributes:
+      label: vido Version & Build
+      placeholder: "e.g. v1.0.22-beta (Build 23)"
+    validations:
+      required: true
+  - type: input
+    id: device_android
+    attributes:
+      label: Phone Model & Android Version
+      placeholder: "e.g. Samsung Galaxy S25+, Android 16 (One UI)"
+    validations:
+      required: true
+  - type: dropdown
+    id: connection_mode
+    attributes:
+      label: Connection Mode
+      options:
+        - Home Wi-Fi (LAN)
+        - Mobile Data (4G/5G) + WireGuard
+        - Mobile Data (4G/5G) + Tailscale
+        - Mobile Data (4G/5G) + Other VPN
+        - Mobile Data (4G/5G) + ntfy / UnifiedPush
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: "1. Open ...\n2. Tap ...\n3. Observe ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Expected vs. Actual Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: sanitized_log
+    attributes:
+      label: Sanitized Diagnostic Log (Optional)
+      render: text

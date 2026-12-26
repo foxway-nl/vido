@@ -1,0 +1,24 @@
+name: Feature Request
+description: Suggest an improvement or new integration for vido.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Use Case
+      description: What are you trying to achieve with vido?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: How should this fit into vido's local-first design?
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Related Hardware / Software (Optional)
+      placeholder: "e.g. Home Assistant, DoorBird, Frigate, Shelly"
