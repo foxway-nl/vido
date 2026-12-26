@@ -57,11 +57,11 @@ No mandatory vendor cloud. No monthly subscription. Connect directly to your **R
 
 ## Screenshots
 
-| Settings & Management | Servers & Integrations | Remote Access (VPN) | Audio & 1800 Hz Test Tone |
+| Live View (Demo Placeholder) | Settings & Management | Servers & Integrations | Remote Access (VPN) |
 | :---: | :---: | :---: | :---: |
-| ![vido Settings and Management menu showing Devices, Servers, Share Access, Appearance, Storage, and System Diagnostics](docs/assets/screenshots/01-settings-overview.webp) | ![vido Servers and Integrations hub with Remote Access VPN, Frigate NVR, MQTT Broker, ntfy UnifiedPush, and fallback toggle](docs/assets/screenshots/02-servers-integrations.webp) | ![vido Remote Access VPN screen with mutually exclusive WireGuard and Tailscale profiles and direct LAN routing](docs/assets/screenshots/03-vpn-remote-access.webp) | ![vido Appearance and App audio profile selector with 1800 Hz hardware test tone frequency setting](docs/assets/screenshots/04-audio-and-test-tone.webp) |
+| ![vido Live View screen with anonymized empty video frame, push-to-talk bar, and English bottom navigation](docs/assets/screenshots/00-live-view-hero.webp) | ![vido Settings and Management menu showing Devices, Servers, Share Access, Appearance, Storage, and System Diagnostics](docs/assets/screenshots/01-settings-overview.webp) | ![vido Servers and Integrations hub with Remote Access VPN, Frigate NVR, MQTT Broker, ntfy UnifiedPush, and fallback toggle](docs/assets/screenshots/02-servers-integrations.webp) | ![vido Remote Access VPN screen with mutually exclusive WireGuard and Tailscale profiles and direct LAN routing](docs/assets/screenshots/03-vpn-remote-access.webp) |
 
-*More setup screens:* [ONVIF & Brand Presets](docs/recipes/onvif-reolink-dahua-hikvision.md) · [SIP / VoIP Intercoms (Beta)](docs/recipes/sip-intercom.md) · [Two-Way Audio WebSocket & Door Opener](docs/recipes/two-way-audio-and-hardware-test.md)
+*More setup screens:* [Audio Profile & 1800 Hz Test Tone](docs/recipes/two-way-audio-and-hardware-test.md) · [ONVIF & Brand Presets](docs/recipes/onvif-reolink-dahua-hikvision.md) · [SIP / VoIP Intercoms (Beta)](docs/recipes/sip-intercom.md) · [Two-Way Audio WebSocket & Door Opener](docs/recipes/door-unlock-smart-home.md)
 
 ---
 
