@@ -38,8 +38,8 @@ This guide gets your first camera or doorbell running in **vido** on home Wi-Fi 
 
 Go to **Settings & Management → Servers & Integrations** and connect at least one trigger:
 
-- **MQTT broker** (recommended on LAN / VPN) — you can use **Auto-detect button press** to capture the topic automatically.
-- **`ntfy / UnifiedPush`** — best for 4G/5G without VPN.
+- **MQTT broker** (recommended on LAN / VPN): you can use **Auto-detect button press** to capture the topic automatically.
+- **`ntfy / UnifiedPush`**: best for 4G/5G without VPN.
 - Or enable **Ring detection via ONVIF PullPoint** *(Beta)* / **SIP / VoIP Intercom (Beta)** on the device page.
 
 ![vido Settings and Management overview screen](assets/screenshots/01-settings-overview.webp){ width="300" }

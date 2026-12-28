@@ -1,5 +1,5 @@
 ---
-title: Recipe — ONVIF Profile S, PullPoint, Reolink, Dahua & Hikvision (Beta)
+title: Recipe: ONVIF Profile S, PullPoint, Reolink, Dahua & Hikvision (Beta)
 description: Set up ONVIF Profile S discovery, PullPoint ring detection, ONVIF relay door unlock, Reolink PoE/WiFi doorbells, Dahua CGI, and Hikvision ISAPI in vido.
 ---
 

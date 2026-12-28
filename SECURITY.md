@@ -1,4 +1,4 @@
-# Security Policy — vido
+# Security Policy: vido
 
 FOXWAY Software takes the security and privacy of **vido** users seriously. Because vido connects directly to cameras, door locks, and private servers on your local network, we follow strict transport and credential-storage rules.
 
@@ -16,7 +16,7 @@ Please **do not** disclose security vulnerabilities in public GitHub issues.
 Report vulnerabilities privately to:
 
 - **Email:** info@foxway.nl
-- **Subject:** `[Security] vido — <short summary>`
+- **Subject:** `[Security] vido: <short summary>`
 - **Include:** app version, Android version, steps to reproduce, and impact.
 
 We aim to acknowledge reports within **5 business days**.
@@ -34,4 +34,4 @@ We aim to acknowledge reports within **5 business days**.
 
 ## Contact
 
-FOXWAY Software — info@foxway.nl — https://foxway.nl
+FOXWAY Software: info@foxway.nl: https://foxway.nl

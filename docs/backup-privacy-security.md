@@ -33,7 +33,7 @@ Under **Settings & Management → Storage & Backup**, you can export and import 
 
 ## 3. Storage & Retention
 
-- Configure local clip retention limits in **Storage & Backup** — older clips are rotated automatically while **favorites are protected**.
+- Configure local clip retention limits in **Storage & Backup**. Older clips are rotated automatically while **favorites are protected**.
 - Optionally configure external self-hosted storage (**SMB/NAS**, **SFTP**, **WebDAV**, or **S3-compatible**).
 
 ---

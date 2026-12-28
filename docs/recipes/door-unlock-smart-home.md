@@ -1,5 +1,5 @@
 ---
-title: Recipe — 2-Step Door Unlock (Shelly, Home Assistant, ESPHome)
+title: Recipe: 2-Step Door Unlock (Shelly, Home Assistant, ESPHome)
 description: Configure safe two-step door and gate unlock buttons in vido for Shelly Gen1, Shelly Plus/Gen2+, Home Assistant webhooks and services, ESPHome, ONVIF Relay, and Custom HTTP.
 ---
 

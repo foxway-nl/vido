@@ -1,5 +1,5 @@
 ---
-title: Recipe — Two-Way Audio & Hardware Loopback Test
+title: Recipe: Two-Way Audio & Hardware Loopback Test
 description: Learn how vido handles echo-free two-way audio (including generic 16 kHz PCM WebSocket talkback bridges) and how to run the safe 1800 Hz acoustic hardware loopback test.
 ---
 
@@ -13,8 +13,8 @@ description: Learn how vido handles echo-free two-way audio (including generic 1
 
 - **ONVIF Profile T Backchannel** (`a=sendonly` over RTSP)
 - **Vendor HTTP Audio** (Hikvision ISAPI, Dahua HTTP, DoorBird HTTP, Axis VAPIX)
-- **SIP / RTP Intercom Audio** *(Beta)* — active during SIP calls
-- **Two-way Audio WebSocket (16 kHz PCM)** *(Beta)* — generic bridge for self-hosted backends accepting raw 16 kHz 16-bit little-endian mono PCM frames:
+- **SIP / RTP Intercom Audio** *(Beta)*: active during SIP calls
+- **Two-way Audio WebSocket (16 kHz PCM)** *(Beta)*: generic bridge for self-hosted backends accepting raw 16 kHz 16-bit little-endian mono PCM frames:
   - Configure under **Devices & Cameras → *Your Device* → Two-way Audio WebSocket (16 kHz PCM)**.
   - Use `ws://` only on private LAN/VPN hosts (e.g., `ws://192.168.1.10:8080/api/v1/ws/talk`) or **`wss://`** externally.
   - Optional **Bearer token** is encrypted locally in `SecureVault`.

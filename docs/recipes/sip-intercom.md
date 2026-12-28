@@ -1,5 +1,5 @@
 ---
-title: Recipe — SIP / VoIP Hybrid Intercoms (Beta)
+title: Recipe: SIP / VoIP Hybrid Intercoms (Beta)
 description: Configure SIP/VoIP doorbell intercoms in vido with 1-tap brand presets (DoorBird, Dahua VTO, Akuvox/2N, FRITZ!Box), hybrid SIP Audio + RTSP Video, DTMF unlock, and 40s ring timeout.
 ---
 
@@ -7,7 +7,7 @@ description: Configure SIP/VoIP doorbell intercoms in vido with 1-tap brand pres
 
 > **Beta Status:** SIP/VoIP intercom support is tested against an isolated SIP server (REGISTER, INVITE, CANCEL, 40s timeout, G.711 audio, and DTMF). Community reports on physical intercom hardware are welcome.
 
-vido includes a lightweight built-in SIP stack — no bloated external SDK required — supporting **hybrid calling** (**`SIP Audio • RTSP Video`**) with strict RTSP audio muting during active SIP calls to prevent echo.
+vido includes a lightweight built-in SIP stack (no heavy external SDK) supporting **hybrid calling** (**`SIP Audio • RTSP Video`**) with strict RTSP audio muting during active SIP calls to prevent echo.
 
 ---
 

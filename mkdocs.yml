@@ -1,5 +1,5 @@
 site_name: vido Documentation
-site_description: Official user guide for vido — a local-first Android smart doorbell & intercom app supporting RTSP/go2rtc, Frigate NVR, MQTT, ntfy, WireGuard, Tailscale, ONVIF, Shelly, Home Assistant, and SIP.
+site_description: Official user guide for vido: a local-first Android smart doorbell & intercom app supporting RTSP/go2rtc, Frigate NVR, MQTT, ntfy, WireGuard, Tailscale, ONVIF, Shelly, Home Assistant, and SIP.
 site_author: FOXWAY Software
 site_url: https://foxway-nl.github.io/vido/
 repo_url: https://github.com/foxway-nl/vido
@@ -68,4 +68,4 @@ nav:
   - Hardware Compatibility: hardware-compatibility.md
   - Privacy Policy: privacy.md
 
-copyright: Copyright &copy; 2026 FOXWAY Software — info@foxway.nl
+copyright: Copyright &copy; 2026 FOXWAY Software: info@foxway.nl

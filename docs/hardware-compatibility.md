@@ -1,6 +1,6 @@
 ---
 title: Hardware Compatibility Matrix
-description: Community hardware compatibility matrix for vido — doorbells, IP cameras, NVRs, smart relays, and SIP intercoms tested on real hardware or verified by protocol suite.
+description: Community hardware compatibility matrix for vido: doorbells, IP cameras, NVRs, smart relays, and SIP intercoms tested on real hardware or verified by protocol suite.
 ---
 
 # Community Hardware Compatibility Matrix
@@ -28,7 +28,7 @@ Help expand this list by submitting a [Hardware Compatibility Report](https://gi
 | **Dahua Cameras / VTO** | Dahua CGI Digest / SIP + RTSP | **Protocol Verified (Beta)** | Community hardware feedback welcome |
 | **Hikvision Intercoms** | Hikvision ISAPI Digest / ONVIF | **Protocol Verified (Beta)** | Create dedicated ONVIF user |
 | **DoorBird / Akuvox / 2N / FRITZ!Box** | SIP / VoIP Hybrid Intercom + DTMF | **Protocol Verified (Beta)** | 1-tap presets built in; hybrid RTSP video with audio-only fallback |
-| **Closed battery cloud-only doorbells** (no RTSP/ONVIF/SIP) | — | **Not Supported** | No open local interface |
+| **Closed battery cloud-only doorbells** (no RTSP/ONVIF/SIP) | N/A | **Not Supported** | No open local interface |
 
 ---
 

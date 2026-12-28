@@ -1,6 +1,6 @@
 ---
-title: Core Concepts — How vido Works
-description: Understand the four building blocks of vido: Video, Ring Trigger, 2-Step Door Unlock, and Two-Way Audio — plus Local on this device vs. Frigate NVR.
+title: Core Concepts: How vido Works
+description: Understand the four building blocks of vido: Video, Ring Trigger, 2-Step Door Unlock, and Two-Way Audio: plus Local on this device vs. Frigate NVR.
 ---
 
 # Core Concepts
@@ -17,10 +17,10 @@ Every camera or doorbell provides a live video stream (typically RTSP or restrea
 ### 2. Ring Trigger (How vido Knows Someone Pressed the Button)
 A ring trigger wakes your phone and opens the incoming call screen:
 
-- **MQTT** — instant push from a local broker (e.g., Mosquitto).
-- **`ntfy / UnifiedPush`** — lightweight 4G/5G push without Firebase Cloud Messaging (FCM).
-- **ONVIF PullPoint** *(Beta)* — direct event subscription from cameras that support ONVIF events.
-- **SIP / VoIP** *(Beta)* — standard SIP `INVITE` from intercoms or PBXs.
+- **MQTT**: instant push from a local broker (e.g., Mosquitto).
+- **`ntfy / UnifiedPush`**: lightweight 4G/5G push without Firebase Cloud Messaging (FCM).
+- **ONVIF PullPoint** *(Beta)*: direct event subscription from cameras that support ONVIF events.
+- **SIP / VoIP** *(Beta)*: standard SIP `INVITE` from intercoms or PBXs.
 
 A central **ring deduplicator** prevents duplicate rings when multiple triggers (for example, MQTT + `ntfy`) fire simultaneously.
 
@@ -30,7 +30,7 @@ Smart-home relays and intercom latches require **two intentional taps** (*Tap ag
 ### 4. Two-Way Audio & Recording Source
 - **Talkback:** Supports ONVIF backchannel, vendor HTTP audio, SIP RTP *(Beta)*, or a generic **Two-way Audio WebSocket (16 kHz PCM)** bridge *(Beta)*.
 - **Recording & AI source (per device):**
-  - **Frigate NVR (recommended):** Server-side AI detection and recording — saves phone battery.
+  - **Frigate NVR (recommended):** Server-side AI detection and recording (saves phone battery).
   - **Local on this device:** On-device AI detection and local clip storage (ideal for wall tablets or setups without Frigate).
   - **Both (Frigate + Local):** Run both independently side by side.
   - **Off:** Live view and incoming calls only.

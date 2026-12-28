@@ -1,8 +1,8 @@
-# Privacy Policy — vido
+# Privacy Policy | vido
 
 **Effective Date:** December 26, 2026  
 **Publisher:** FOXWAY Software  
-**Contact:** info@foxway.nl — https://foxway.nl
+**Contact:** info@foxway.nl | https://foxway.nl
 
 This Privacy Policy explains how **vido** (Android package `app.opendoorbell`) handles data when you use our local-first smart doorbell and intercom app.
 
@@ -62,7 +62,7 @@ It only queries these explicit VPN client packages and the UnifiedPush intent to
 
 ## 4. Third-Party Services You Choose to Connect
 
-If you configure optional integrations — such as Frigate NVR, Mosquitto MQTT, a self-hosted `ntfy` server, a VPN app, Home Assistant, Shelly, ESPHome, or your own NAS/S3 storage — data flows directly between your device and those endpoints under the privacy terms of the services you control.
+If you configure optional integrations, such as Frigate NVR, Mosquitto MQTT, a self-hosted `ntfy` server, a VPN app, Home Assistant, Shelly, ESPHome, or your own NAS/S3 storage, data flows directly between your device and those endpoints under the privacy terms of the services you control.
 
 ---
 

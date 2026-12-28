@@ -1,11 +1,11 @@
 ---
-title: Recipe — 4G Remote Access (WireGuard, Tailscale & ntfy)
+title: Recipe: 4G Remote Access (WireGuard, Tailscale & ntfy)
 description: Configure fast, private 4G/5G doorbell alerts and live video using WireGuard or Tailscale split tunneling (Android Auto safe) plus self-hosted ntfy / UnifiedPush.
 ---
 
 # Recipe: 4G Remote Access (WireGuard, Tailscale & `ntfy`)
 
-You do **not** need to expose cameras, Frigate, or MQTT directly to the public internet. Choose one private VPN profile in **vido** — and optionally pair it with self-hosted **`ntfy`**.
+You do **not** need to expose cameras, Frigate, or MQTT directly to the public internet. Choose one private VPN profile in **vido**, and optionally pair it with self-hosted **`ntfy`**.
 
 ---
 

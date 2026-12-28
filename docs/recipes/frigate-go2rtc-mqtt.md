@@ -1,5 +1,5 @@
 ---
-title: Recipe — Frigate NVR + go2rtc + Mosquitto MQTT
+title: Recipe: Frigate NVR + go2rtc + Mosquitto MQTT
 description: Connect vido to Frigate NVR, go2rtc restreaming, and Mosquitto MQTT with a read-only user, zero RTSP single-session conflicts, and central ring deduplication.
 ---
 

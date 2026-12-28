@@ -1,6 +1,6 @@
-# vido — Local-First Android Smart Doorbell & Intercom App
+# vido: Local-First Android Smart Doorbell & Intercom App
 
-**vido** is a local-first Android smart doorbell & intercom app by **FOXWAY Software** — currently in **free public beta (closed-source, testing only)** before launching commercially on the Google Play Store.
+**vido** is a local-first Android smart doorbell & intercom app by **FOXWAY Software**: currently in **free public beta (closed-source, testing only)** before launching commercially on the Google Play Store.
 
 No mandatory vendor cloud. No monthly subscription. Connect directly to your **RTSP / go2rtc** streams, **Frigate NVR**, **MQTT**, **ntfy / UnifiedPush**, **WireGuard / Tailscale** 4G tunnels, **ONVIF PullPoint** cameras, **Shelly / Home Assistant** door relays, and **SIP / VoIP** intercoms.
 
@@ -111,4 +111,4 @@ Found a bug or tested vido with your doorbell model? Please open an issue using 
 
 Copyright © 2026 **FOXWAY Software**. All Rights Reserved.  
 See [LICENSE](LICENSE), [PRIVACY.md](PRIVACY.md), and [SECURITY.md](SECURITY.md).  
-Contact: info@foxway.nl — https://foxway.nl
+Contact: info@foxway.nl: https://foxway.nl

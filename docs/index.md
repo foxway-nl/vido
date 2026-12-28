@@ -1,5 +1,5 @@
 ---
-title: vido — Local-First Android Smart Doorbell & Intercom Guide
+title: vido: Local-First Android Smart Doorbell & Intercom Guide
 description: Official documentation for vido by FOXWAY Software. Connect RTSP/go2rtc cameras, Frigate NVR, MQTT, ntfy, WireGuard, Tailscale, ONVIF, Shelly, Home Assistant, and SIP intercoms with no vendor cloud.
 ---
 
